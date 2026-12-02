@@ -1,0 +1,52 @@
+﻿{
+    "CheckedAt":  "2026-12-03T01:50:37.3764324+09:00",
+    "CheckMode":  "Read-only, no elevation requested",
+    "InstalledPackages":  [
+                              {
+                                  "Name":  "Dohi.FileRenamerDohi",
+                                  "PackageFullName":  "Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16",
+                                  "Status":  "Ok",
+                                  "InstallLocation":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16",
+                                  "InstalledSigner":  "9D39351984038FA11B50052D258C4AC8E0700C3D",
+                                  "CmsSignatureValid":  true,
+                                  "TrustedPeoplePresent":  true,
+                                  "NotAfter":  "2026-12-25T00:22:15.0000000+09:00"
+                              },
+                              {
+                                  "Name":  "Dohi.FileRenamerDpiControl",
+                                  "PackageFullName":  "Dohi.FileRenamerDpiControl_1.0.2.0_x64__0xzf0d7sark16",
+                                  "Status":  "Ok",
+                                  "InstallLocation":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDpiControl_1.0.2.0_x64__0xzf0d7sark16",
+                                  "InstalledSigner":  "999D53F9FFAFC36DBC669C92A0FD83965BB983B7",
+                                  "CmsSignatureValid":  true,
+                                  "TrustedPeoplePresent":  true,
+                                  "NotAfter":  "2026-12-25T00:24:24.0000000+09:00"
+                              }
+                          ],
+    "ExpiredCertificates":  [
+                                {
+                                    "Thumbprint":  "FC096C0558E4B2E1FDB6E19D8E0582AD8AC96B72",
+                                    "Present":  false
+                                },
+                                {
+                                    "Thumbprint":  "61B3700646E33F0F9F804B7DF91F2D19D499F0F1",
+                                    "Present":  false
+                                },
+                                {
+                                    "Thumbprint":  "327E19267FB38AFEC6C203002C387A717450F541",
+                                    "Present":  false
+                                }
+                            ],
+    "OriginalPackages":  [
+                             {
+                                 "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Release\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                                 "Sha256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                                 "MatchesExpected":  true
+                             },
+                             {
+                                 "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\output\\store-submission\\1.0.2.0\\제출용\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                                 "Sha256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                                 "MatchesExpected":  true
+                             }
+                         ]
+}

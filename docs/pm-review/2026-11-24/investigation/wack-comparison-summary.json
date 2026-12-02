@@ -1,0 +1,97 @@
+﻿{
+    "Runs":  [
+                 {
+                     "Source":  "docs/pm-review/2026-11-24/evidence/wack-summary.json",
+                     "SourceSha256":  "77A9B0512548446F8433859CBE1F998BD31E8BA0570D565E89DF65CED62E7E2B",
+                     "CheckedAt":  "2026-11-13T00:33:23.7610102+09:00",
+                     "PackageFullName":  "Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16",
+                     "ToolVersion":  "10.0.26100.9457",
+                     "ExitCode":  0,
+                     "OverallResult":  "WARNING",
+                     "PartialRun":  "FALSE",
+                     "WorkingDirectory":  "C:\\ProgramData\\FileRenamer\\Wack\\20261113-003056-f17ce17b",
+                     "TestCount":  24,
+                     "ResultCounts":  [
+                                          {
+                                              "Name":  "PASS",
+                                              "Count":  22
+                                          },
+                                          {
+                                              "Name":  "FAIL",
+                                              "Count":  1
+                                          },
+                                          {
+                                              "Name":  "WARNING",
+                                              "Count":  1
+                                          }
+                                      ],
+                     "NonPassTests":  [
+                                          {
+                                              "Name":  "차단된 실행 파일",
+                                              "Optional":  true,
+                                              "Result":  "FAIL",
+                                              "MessageCount":  44
+                                          },
+                                          {
+                                              "Name":  "DPIAwarenessValidation",
+                                              "Optional":  false,
+                                              "Result":  "WARNING",
+                                              "MessageCount":  2
+                                          }
+                                      ]
+                 },
+                 {
+                     "Source":  "artifacts/msix/Wack/20261203-010453-0b0bfb95/summary.json",
+                     "SourceSha256":  "ACEE951A06888A8EC899421E337118EA219033D282E4F60C40B044ECB9ECF5FB",
+                     "CheckedAt":  "2026-12-03T01:07:18.9206849+09:00",
+                     "PackageFullName":  "Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16",
+                     "ToolVersion":  "10.0.26100.9457",
+                     "ExitCode":  0,
+                     "OverallResult":  "WARNING",
+                     "PartialRun":  "FALSE",
+                     "WorkingDirectory":  "C:\\ProgramData\\FileRenamer\\Wack\\20261203-010453-0b0bfb95",
+                     "TestCount":  24,
+                     "ResultCounts":  [
+                                          {
+                                              "Name":  "PASS",
+                                              "Count":  22
+                                          },
+                                          {
+                                              "Name":  "FAIL",
+                                              "Count":  1
+                                          },
+                                          {
+                                              "Name":  "WARNING",
+                                              "Count":  1
+                                          }
+                                      ],
+                     "NonPassTests":  [
+                                          {
+                                              "Name":  "차단된 실행 파일",
+                                              "Optional":  true,
+                                              "Result":  "FAIL",
+                                              "MessageCount":  44
+                                          },
+                                          {
+                                              "Name":  "DPIAwarenessValidation",
+                                              "Optional":  false,
+                                              "Result":  "WARNING",
+                                              "MessageCount":  2
+                                          }
+                                      ]
+                 }
+             ],
+    "AllTestNamesOptionalFlagsResultsAndMessagesIdentical":  true,
+    "LatestXml":  {
+                      "Source":  "artifacts/msix/Wack/20261203-010453-0b0bfb95/report.xml",
+                      "SourceSha256":  "98DF7517B97780315ADCD77B6D3C72A6082A0BB03B8FB94BB647FEA83FC44EE7",
+                      "OverallResult":  "WARNING",
+                      "PartialRun":  "FALSE",
+                      "TestCount":  24,
+                      "SummaryResultsMatch":  true
+                  },
+    "DpiMessages":  [
+                        "이진 파일 C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe을(를) 처리하지 못했습니다.",
+                        "앱 Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16이(가) DPI를 인식하지 않습니다."
+                    ]
+}

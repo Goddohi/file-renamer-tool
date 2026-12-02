@@ -1,0 +1,23 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\wpf\\artifacts\\fr-investigation\\manifests\\control.manifest.xml",
+        "Sha256":  "906E1C0ED873A758556AD3FDDE5B51C09E279D116684B40E643E930E3F2D52B9",
+        "DpiAwareness":  "PerMonitorV2",
+        "DpiAware":  "true/pm",
+        "RequestedExecutionLevel":  "asInvoker"
+    },
+    {
+        "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\wpf\\artifacts\\fr-investigation\\manifests\\installed.manifest.xml",
+        "Sha256":  "906E1C0ED873A758556AD3FDDE5B51C09E279D116684B40E643E930E3F2D52B9",
+        "DpiAwareness":  "PerMonitorV2",
+        "DpiAware":  "true/pm",
+        "RequestedExecutionLevel":  "asInvoker"
+    },
+    {
+        "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\wpf\\artifacts\\fr-investigation\\manifests\\package.manifest.xml",
+        "Sha256":  "906E1C0ED873A758556AD3FDDE5B51C09E279D116684B40E643E930E3F2D52B9",
+        "DpiAwareness":  "PerMonitorV2",
+        "DpiAware":  "true/pm",
+        "RequestedExecutionLevel":  "asInvoker"
+    }
+]
