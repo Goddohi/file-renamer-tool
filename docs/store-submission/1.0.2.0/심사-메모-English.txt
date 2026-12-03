@@ -4,9 +4,8 @@ Test steps: launch the app, add disposable sample files, select Find and Replace
 
 The runFullTrust capability is used to run the desktop process for local file renaming, collision checks and undo. The application manifest specifies asInvoker. The app does not require administrator elevation for normal use.
 
-Local validation for package 1.0.2.0 (x64), WACK 10.0.26100.9457:
-The full run completed with OVERALL_RESULT=WARNING and PARTIAL_RUN=FALSE. 22 of 24 tests passed. The optional Blocked Executables test reported references in bundled .NET/WPF components and the app host. The DPI test reported an E_FAIL while inspecting the executable in the WindowsApps installation directory. The identical executable hash was recognized as PerMonitorV2 by the same binary analyzer after copying it to a normal directory. The installed application's main window was also verified at runtime as PerMonitorV2.
+The app declares Per-Monitor V2 DPI awareness in its embedded application manifest (PerMonitorV2, true/pm). In local WACK runs, DPIAwarenessValidation reported a warning because the analyzer could not process the binary at its installed location: CreateActCtx on files under WindowsApps returns access denied on our test machine, which also happens for Microsoft's own Store apps (e.g. Windows Terminal, Notepad). The same binary, and a minimal WPF control app with the same manifest, are reported as Per-Monitor V2 aware when analyzed outside the WindowsApps folder, and the installed app's window runs as Per-Monitor V2 at runtime. The app was manually checked at 100%, 150% and 200% scaling and when moved between monitors with different scaling. The Blocked executables findings come from the bundled .NET / WPF runtime files; the app's own code does not start processes.
 
-Original reports and diagnostics have been retained. We are not claiming a clean WACK pass.
+We are not claiming a clean WACK pass.
 
 Support: kmam147@gmail.com

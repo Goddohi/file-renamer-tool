@@ -57,7 +57,7 @@ dotnet publish src/FileRenamer.App -c Release -r win-x64 --self-contained -p:Pub
 
 현재 제출 후보는 `artifacts/msix/Release/Dohi.FileRenamerDohi_1.0.2.0_x64.msix`입니다.
 실제 스크린샷과 단계별 이유를 담은 [Store 등록 따라 하기 가이드](docs/store-submission/1.0.2.0/처음부터-따라하기.html)와 [준비 자료 상태](docs/store-submission/1.0.2.0/링크-및-상태.txt)를 참고하세요.
-2026-11-13 전체 WACK 검사 결과는 **WARNING**이며, 남은 DPI 분석기 경고와 선택 검사 결과는 [패키징 안내](packaging/README.md)에 기록했습니다. Store 업로드 및 심사 제출은 아직 진행하지 않았습니다.
+전체 WACK 검사 결과는 **WARNING**입니다(2026-11-13, 2026-12-03 재실행 동일). DPI 경고의 원인 조사와 QA 결과, 조건부 제출 결정은 [PM 검토 결과](docs/pm-review/2026-11-24/PM-검토결과-2026-12-03.md)에, 패키징 절차는 [패키징 안내](packaging/README.md)에 정리했습니다.
 
 Windows에서 다음 명령으로 런타임이 포함된 x64 MSIX를 만듭니다.
 
