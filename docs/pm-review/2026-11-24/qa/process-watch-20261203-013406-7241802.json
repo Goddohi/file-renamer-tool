@@ -1,0 +1,132 @@
+{
+    "SchemaVersion":  1,
+    "StartedAt":  "2026-12-03T01:34:06.7241802+09:00",
+    "LastSavedAt":  "2026-12-03T01:48:26.9507622+09:00",
+    "EndedAt":  null,
+    "Status":  "Running",
+    "StopReason":  null,
+    "DurationMinutes":  120,
+    "PollIntervalMilliseconds":  500,
+    "PollAttempts":  1687,
+    "SuccessfulPolls":  1687,
+    "PackageName":  "Dohi.FileRenamerDohi",
+    "InstalledPackages":  [
+                              {
+                                  "PackageFullName":  "Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16",
+                                  "InstallLocation":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16"
+                              }
+                          ],
+    "ExpectedExecutablePaths":  [
+                                    "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe"
+                                ],
+    "OutputPath":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\process-watch-20261203-013406-7241802.json",
+    "Scope":  "Current-user installed package; direct children only; no app launch or elevation.",
+    "Limitations":  [
+                        "Processes that live for less than 0.5 seconds can be missed between polls, including app instances.",
+                        "CIM query and JSON write time can extend the effective interval beyond 0.5 seconds.",
+                        "No observed children does not prove absence of process creation.",
+                        "CommandLine, ExecutablePath or CreationDate may be unavailable without additional permissions; no elevation is attempted.",
+                        "App exits are inferred between LastSeenAt and ExitObservedAt, not exact OS exit timestamps.",
+                        "Only direct children with ParentProcessId matching a verified app instance are recorded; grandchildren and broker-created processes are outside scope.",
+                        "An app must match a current-user package installation path. Unverifiable same-name processes are excluded and noted.",
+                        "PID plus CreationDate identifies instances; children are correlated by parent PID and observed app lifetime. Ambiguous PID reuse is not proof of parentage.",
+                        "Package paths are resolved when monitoring starts; restart the watcher after installing an updated package.",
+                        "Ctrl+C attempts a final save; forced termination preserves only the last completed snapshot."
+                    ],
+    "AppInstances":  [
+                         {
+                             "InstanceId":  "33824|2026-12-03T01:45:35.7415580+09:00",
+                             "Name":  "FileRenamer.App.exe",
+                             "ProcessId":  33824,
+                             "ExecutablePath":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe",
+                             "CommandLine":  "\"C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe\" ",
+                             "CreatedAt":  "2026-12-03T01:45:35.7415580+09:00",
+                             "FirstObservedAt":  "2026-12-03T01:45:36.2836727+09:00",
+                             "LastSeenAt":  "2026-12-03T01:46:51.5415910+09:00",
+                             "ExitObservedAt":  "2026-12-03T01:46:52.0779124+09:00",
+                             "LastSeenBeforeExit":  "2026-12-03T01:46:51.5415910+09:00",
+                             "Status":  "ObservedExited"
+                         },
+                         {
+                             "InstanceId":  "25736|2026-12-03T01:46:54.6440700+09:00",
+                             "Name":  "FileRenamer.App.exe",
+                             "ProcessId":  25736,
+                             "ExecutablePath":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe",
+                             "CommandLine":  "\"C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe\" ",
+                             "CreatedAt":  "2026-12-03T01:46:54.6440700+09:00",
+                             "FirstObservedAt":  "2026-12-03T01:46:55.1071056+09:00",
+                             "LastSeenAt":  "2026-12-03T01:47:21.7302075+09:00",
+                             "ExitObservedAt":  "2026-12-03T01:47:22.1915455+09:00",
+                             "LastSeenBeforeExit":  "2026-12-03T01:47:21.7302075+09:00",
+                             "Status":  "ObservedExited"
+                         },
+                         {
+                             "InstanceId":  "18664|2026-12-03T01:47:43.2059260+09:00",
+                             "Name":  "FileRenamer.App.exe",
+                             "ProcessId":  18664,
+                             "ExecutablePath":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe",
+                             "CommandLine":  "\"C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe\" ",
+                             "CreatedAt":  "2026-12-03T01:47:43.2059260+09:00",
+                             "FirstObservedAt":  "2026-12-03T01:47:43.6928126+09:00",
+                             "LastSeenAt":  "2026-12-03T01:47:59.9310458+09:00",
+                             "ExitObservedAt":  "2026-12-03T01:48:00.4397353+09:00",
+                             "LastSeenBeforeExit":  "2026-12-03T01:47:59.9310458+09:00",
+                             "Status":  "ObservedExited"
+                         }
+                     ],
+    "Events":  [
+                   {
+                       "Type":  "AppObservedStart",
+                       "InstanceId":  "33824|2026-12-03T01:45:35.7415580+09:00",
+                       "ProcessId":  33824,
+                       "CreatedAt":  "2026-12-03T01:45:35.7415580+09:00",
+                       "ObservedAt":  "2026-12-03T01:45:36.2836727+09:00"
+                   },
+                   {
+                       "Type":  "AppObservedExit",
+                       "InstanceId":  "33824|2026-12-03T01:45:35.7415580+09:00",
+                       "ProcessId":  33824,
+                       "LastSeenAt":  "2026-12-03T01:46:51.5415910+09:00",
+                       "ObservedAt":  "2026-12-03T01:46:52.0779124+09:00",
+                       "ExactExitTimeKnown":  false
+                   },
+                   {
+                       "Type":  "AppObservedStart",
+                       "InstanceId":  "25736|2026-12-03T01:46:54.6440700+09:00",
+                       "ProcessId":  25736,
+                       "CreatedAt":  "2026-12-03T01:46:54.6440700+09:00",
+                       "ObservedAt":  "2026-12-03T01:46:55.1071056+09:00"
+                   },
+                   {
+                       "Type":  "UnverifiedAppExcluded",
+                       "ObservedAt":  "2026-12-03T01:47:21.7302075+09:00",
+                       "ProcessId":  25736,
+                       "ExecutablePath":  null,
+                       "CreatedAt":  "2026-12-03T01:46:54.6440700+09:00",
+                       "Reason":  "Missing path/creation time or path does not match installed package."
+                   },
+                   {
+                       "Type":  "AppObservedExit",
+                       "InstanceId":  "25736|2026-12-03T01:46:54.6440700+09:00",
+                       "ProcessId":  25736,
+                       "LastSeenAt":  "2026-12-03T01:47:21.7302075+09:00",
+                       "ObservedAt":  "2026-12-03T01:47:22.1915455+09:00",
+                       "ExactExitTimeKnown":  false
+                   },
+                   {
+                       "Type":  "AppObservedStart",
+                       "InstanceId":  "18664|2026-12-03T01:47:43.2059260+09:00",
+                       "ProcessId":  18664,
+                       "CreatedAt":  "2026-12-03T01:47:43.2059260+09:00",
+                       "ObservedAt":  "2026-12-03T01:47:43.6928126+09:00"
+                   },
+                   {
+                       "Type":  "AppObservedExit",
+                       "InstanceId":  "18664|2026-12-03T01:47:43.2059260+09:00",
+                       "ProcessId":  18664,
+                       "LastSeenAt":  "2026-12-03T01:47:59.9310458+09:00",
+                       "ObservedAt":  "2026-12-03T01:48:00.4397353+09:00",
+                       "ExactExitTimeKnown":  false
+                   }
+               ]
+}

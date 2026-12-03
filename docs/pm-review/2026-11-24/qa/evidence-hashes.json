@@ -1,0 +1,636 @@
+﻿{
+    "ReportValueMismatches":  [
+
+                              ],
+    "ComparisonStatus":  "all matched",
+    "CapturedAt":  "2026-11-25T00:23:53.9914514+09:00",
+    "Repository":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA",
+    "Commit":  "9d2130b58ed9e14d9aaa6a8b871871adc0a57788",
+    "Scope":  "Read-only collection; no app launch, WACK rerun, UI automation, elevation, source changes or commit.",
+    "CurrentOS":  {
+                      "Caption":  "Microsoft Windows 11 Home",
+                      "Version":  "10.0.26200",
+                      "BuildNumber":  "26200",
+                      "UBR":  9974,
+                      "FullBuild":  "26200.9974",
+                      "DisplayVersion":  "25H2",
+                      "Architecture":  "64비트"
+                  },
+    "HistoricalWack":  {
+                           "Version":  "10.0.26100.9457",
+                           "OSVersion":  "10.0.26200.0",
+                           "OS":  "Microsoft Windows 11 Home",
+                           "GeneratedAt":  "2026-11-13 오전 12:33:23",
+                           "OverallResult":  "WARNING",
+                           "PartialRun":  "FALSE"
+                       },
+    "InstalledPackages":  [
+                              {
+                                  "Name":  "Dohi.FileRenamerDohi",
+                                  "Version":  "1.0.2.0",
+                                  "PackageFullName":  "Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16",
+                                  "PackageFamilyName":  "Dohi.FileRenamerDohi_0xzf0d7sark16",
+                                  "Architecture":  "X64",
+                                  "Publisher":  "CN=E48A1617-7247-4DD8-BB45-93E40961D6D4",
+                                  "InstallLocation":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16",
+                                  "Status":  "Ok",
+                                  "SignatureKind":  "Developer",
+                                  "IsDevelopmentMode":  false,
+                                  "IsFramework":  false,
+                                  "NonRemovable":  false
+                              }
+                          ],
+    "Comparisons":  [
+                        {
+                            "Check":  "release",
+                            "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Release\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                            "ExpectedSHA256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                            "ActualSHA256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                            "Match":  true
+                        },
+                        {
+                            "Check":  "submission",
+                            "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\output\\store-submission\\1.0.2.0\\제출용\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                            "ExpectedSHA256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                            "ActualSHA256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                            "Match":  true
+                        },
+                        {
+                            "Check":  "previous-test-signed",
+                            "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Test-1.0.2.0\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                            "ExpectedSHA256":  "04B3B2A89A9F41FF81D6579EA9FEE6D1109E5F0CFC80DABC6B5F65661ED691AB",
+                            "ActualSHA256":  "04B3B2A89A9F41FF81D6579EA9FEE6D1109E5F0CFC80DABC6B5F65661ED691AB",
+                            "Match":  true
+                        },
+                        {
+                            "Check":  "installed-exe",
+                            "Path":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe",
+                            "ExpectedSHA256":  "DAE38E41528B1E0F37E3D807885390A7694075B58085FC5AEDB6208F2AB1664F",
+                            "ActualSHA256":  "DAE38E41528B1E0F37E3D807885390A7694075B58085FC5AEDB6208F2AB1664F",
+                            "Match":  true
+                        },
+                        {
+                            "Check":  "release == submission",
+                            "PathA":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Release\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                            "PathB":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\output\\store-submission\\1.0.2.0\\제출용\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                            "SHA256A":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                            "SHA256B":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                            "Match":  true
+                        },
+                        {
+                            "Check":  "report.xml == wack-report.xml",
+                            "PathA":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Wack\\20261113-003056-f17ce17b\\report.xml",
+                            "PathB":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\wack-report.xml",
+                            "SHA256A":  "024E425FC70F7222A0C2BB9E0E050463E36024A478274DA67291BA2CF64B62BD",
+                            "SHA256B":  "024E425FC70F7222A0C2BB9E0E050463E36024A478274DA67291BA2CF64B62BD",
+                            "Match":  true
+                        },
+                        {
+                            "Check":  "summary.json == wack-summary.json",
+                            "PathA":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Wack\\20261113-003056-f17ce17b\\summary.json",
+                            "PathB":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\wack-summary.json",
+                            "SHA256A":  "77A9B0512548446F8433859CBE1F998BD31E8BA0570D565E89DF65CED62E7E2B",
+                            "SHA256B":  "77A9B0512548446F8433859CBE1F998BD31E8BA0570D565E89DF65CED62E7E2B",
+                            "Match":  true
+                        }
+                    ],
+    "Files":  [
+                  {
+                      "Role":  "release",
+                      "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Release\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                      "SizeBytes":  71207852,
+                      "SHA256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                      "LastWriteTimeUtc":  "2026-11-12T15:28:28.6766932Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "submission",
+                      "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\output\\store-submission\\1.0.2.0\\제출용\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                      "SizeBytes":  71207852,
+                      "SHA256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
+                      "LastWriteTimeUtc":  "2026-11-12T15:28:28.6766932Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "previous-test-signed",
+                      "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Test-1.0.2.0\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                      "SizeBytes":  71226204,
+                      "SHA256":  "04B3B2A89A9F41FF81D6579EA9FEE6D1109E5F0CFC80DABC6B5F65661ED691AB",
+                      "LastWriteTimeUtc":  "2026-11-12T15:28:49.1995158Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "installed-exe",
+                      "Path":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe",
+                      "SizeBytes":  161280,
+                      "SHA256":  "DAE38E41528B1E0F37E3D807885390A7694075B58085FC5AEDB6208F2AB1664F",
+                      "LastWriteTimeUtc":  "2026-11-12T15:30:55.7565760Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "evidence-copy",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\blocked-executables-trace.txt",
+                      "SizeBytes":  10237,
+                      "SHA256":  "877CB577B0423FC2BCDF89DBE869AD750A41BFAAE2834FEDB1E96FCE9C5423C0",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.0823478Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "evidence-copy",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\dpi-analysis-trace.txt",
+                      "SizeBytes":  3255,
+                      "SHA256":  "AB6A4903E4E60E50D818123366DC6490A8A8AE84CF4EBFC6264DE66F90D46785",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.0823478Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "evidence-copy",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\startup-dpi.json",
+                      "SizeBytes":  411,
+                      "SHA256":  "78B45FE5371AB297F3733E3D88676317E0E56326C8128A09F05EC3F32CFCA840",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.0841090Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "evidence-copy",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\verification.json",
+                      "SizeBytes":  1587,
+                      "SHA256":  "E0045C2EFF6A766EF98F566700459B6B32BFEA187F7F5D5C18E3D2B6FDCD4E96",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.0851119Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "evidence-copy",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\wack-report.xml",
+                      "SizeBytes":  6899869,
+                      "SHA256":  "024E425FC70F7222A0C2BB9E0E050463E36024A478274DA67291BA2CF64B62BD",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.1086621Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "evidence-copy",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\wack-summary.json",
+                      "SizeBytes":  15134,
+                      "SHA256":  "77A9B0512548446F8433859CBE1F998BD31E8BA0570D565E89DF65CED62E7E2B",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.1106629Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "original-wack",
+                      "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Wack\\20261113-003056-f17ce17b\\report.xml",
+                      "SizeBytes":  6899869,
+                      "SHA256":  "024E425FC70F7222A0C2BB9E0E050463E36024A478274DA67291BA2CF64B62BD",
+                      "LastWriteTimeUtc":  "2026-11-12T15:33:23.2833672Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "original-wack",
+                      "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Wack\\20261113-003056-f17ce17b\\summary.json",
+                      "SizeBytes":  15134,
+                      "SHA256":  "77A9B0512548446F8433859CBE1F998BD31E8BA0570D565E89DF65CED62E7E2B",
+                      "LastWriteTimeUtc":  "2026-11-12T15:33:23.7640097Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "pm-report",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\PM-검토요청-보고서.txt",
+                      "SizeBytes":  11662,
+                      "SHA256":  "18D186B38DFCE46DA1C9493FAB2A1085CDE568C9090BDDFC38E8600C17642660",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.0788459Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "installed-supporting-evidence",
+                      "Path":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.deps.json",
+                      "SizeBytes":  35929,
+                      "SHA256":  "CF7097E32126C3D7F43D56C38311FD3B213EA2624BD5EF73EC61B757AECC6688",
+                      "LastWriteTimeUtc":  "2026-11-12T15:30:55.7475755Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "installed-supporting-evidence",
+                      "Path":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.runtimeconfig.json",
+                      "SizeBytes":  439,
+                      "SHA256":  "E8213E0B3D34A05A34ECC56F4AD61619A5F6A1CF0C17212185CF2346A5E6D951",
+                      "LastWriteTimeUtc":  "2026-11-09T16:53:13.9445617Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "installed-supporting-evidence",
+                      "Path":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.dll",
+                      "SizeBytes":  88576,
+                      "SHA256":  "8AB72B1957FFCF8E4A309C3CA92727A5A7445E8C78237E5AF778EB657A5B3C7C",
+                      "LastWriteTimeUtc":  "2026-11-12T15:30:55.7485752Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "installed-supporting-evidence",
+                      "Path":  "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.Core.dll",
+                      "SizeBytes":  35328,
+                      "SHA256":  "1CC4A997F726FEE64F13B5A752B0540899052D900FD1619873C7CC9B140667F7",
+                      "LastWriteTimeUtc":  "2026-11-12T15:30:55.7595750Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\TemplateMode.cs",
+                      "SizeBytes":  1351,
+                      "SHA256":  "83D24B3FEE98E201981831DEA600A09214ED5329220CA038D1BC3394455BBD0B",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6984724Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\SettingsStore.cs",
+                      "SizeBytes":  2253,
+                      "SHA256":  "1CF26CC173F4E49BE1ECE0511CCFF37DA1E60E0BEC399FFDA887365344502F30",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6964732Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\SequenceMode.cs",
+                      "SizeBytes":  988,
+                      "SHA256":  "BA1574090C2AFDF21A715F0A7D9E481289691F1B0271B35D884EF09380C4DC51",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6954724Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\ReplaceMode.cs",
+                      "SizeBytes":  1269,
+                      "SHA256":  "DE5D782F74DAD2DE3BCA9B5DB8F83513727AFA18CBC70D206D4184A95B47266A",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6944732Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\RenameRuleException.cs",
+                      "SizeBytes":  110,
+                      "SHA256":  "846A3013648F9B1410994B95EBA653BE0243051F722D7D53E33FA1B6EFCB481D",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6884172Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\RenamePlanner.cs",
+                      "SizeBytes":  3428,
+                      "SHA256":  "2A8F1C2425EB6E6E22EDD531F6DACD6FBE0DD70B49D37D27004F0FB1CFB35774",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6844154Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\RenameExecutor.cs",
+                      "SizeBytes":  2698,
+                      "SHA256":  "B7A2796700A2DC8394958D2F2453C098B7A13406B416A5C963C6B5BF539FACE5",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6784036Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\NameDiff.cs",
+                      "SizeBytes":  5328,
+                      "SHA256":  "78BAEBA09DFF86B303E5B81FF4DCE347F4C3D421ADA7F04E2111FD9AB916F559",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6718738Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\IRenameMode.cs",
+                      "SizeBytes":  353,
+                      "SHA256":  "E66432C64A79565E7DEBF97A8D5A9AFB0D489512D62F9BAF5BAB021BD99A890C",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6643733Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\FolderExpander.cs",
+                      "SizeBytes":  868,
+                      "SHA256":  "972B977E9C9BBF0823DC84A60BF6689082E6C30276F3C0617407C998E23E1D5E",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6633745Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\FileRenamer.Core.csproj",
+                      "SizeBytes":  264,
+                      "SHA256":  "40BB0157B29EF44695460C7CA53C4F0B7DC8909E6A8E33F77A662893415A998D",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6623739Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\FileNameSplitter.cs",
+                      "SizeBytes":  403,
+                      "SHA256":  "C2A7B4C1B689F30A03BC4E32F9840002AC1569D8DA6362C48ED96CD69E5E355F",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6613744Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\CaseMode.cs",
+                      "SizeBytes":  1108,
+                      "SHA256":  "0BB446CCAE8DCA0973DB7F08BFAB712F0494719AE5B7BF1E86A17AAC234AB223",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6413276Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.Core\\AppSettings.cs",
+                      "SizeBytes":  1156,
+                      "SHA256":  "0CF1310B1B54A2364C4BBEC6A3DB08ED554D5CF95D80B81100514219CADC3237",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6393242Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\FileRenamer.App.csproj",
+                      "SizeBytes":  901,
+                      "SHA256":  "E3D71C1528AE0BD54B8F216E66B8AEBC94BD9F141DC70EDE14B927A6EC279C1A",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.5966488Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\DiffText.cs",
+                      "SizeBytes":  1922,
+                      "SHA256":  "45647AB59F5628282CE3DBCF856BDD5B705D8A934D906043004D159EBE7D8A6F",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.5956408Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\Converters.cs",
+                      "SizeBytes":  985,
+                      "SHA256":  "2576524C82DB3D75C476E821579EFC0A0B7B1F1B8F232017F64E48BE8A7FFE48",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.5903181Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\Themes\\Styles.xaml",
+                      "SizeBytes":  24950,
+                      "SHA256":  "B16855C906BCA520261EDFEE2F46C44105A5DF7BCFE33097081DB974BC9D9FC0",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6302632Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\Themes\\Light.xaml",
+                      "SizeBytes":  2175,
+                      "SHA256":  "89C407BC0A0BFDBF4B02BD1F63C9B0353F81383D287DBDC3A168CEF8653F3176",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6292622Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\Themes\\Dark.xaml",
+                      "SizeBytes":  2190,
+                      "SHA256":  "2762DD643764134DF8085EF9105AD74E7438604538F26077CB0EDA5DE5AF6BDF",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6282621Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\SettingsWindow.xaml.cs",
+                      "SizeBytes":  2078,
+                      "SHA256":  "2910641DEEC53D4586CCC939E55BD167A79B44240BA07AD54DA443568FE2F340",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6201579Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\SettingsWindow.xaml",
+                      "SizeBytes":  9090,
+                      "SHA256":  "F596CEBE058AD7D85FE289D38A454625C8610767E445F58F7556336FB2CC7C38",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6161596Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\RelayCommand.cs",
+                      "SizeBytes":  520,
+                      "SHA256":  "4AA45B47DB2F94BC1C19244DA14C355F0ABED762DA992FC297E301390227EB69",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6151605Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\MainWindow.xaml.cs",
+                      "SizeBytes":  3906,
+                      "SHA256":  "048FA93B33DCCD73000A4B707A741F9A44165B2A98E036EE2EC2F7A535E5AD4F",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6131617Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\MainWindow.xaml",
+                      "SizeBytes":  35793,
+                      "SHA256":  "D3704A21B7B398FC887EAFCFCCFC34A19E17DA10E0DAA74F67170C91FCDEE0CB",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6081580Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\MainViewModel.cs",
+                      "SizeBytes":  14345,
+                      "SHA256":  "20C9E6273575A3FB2260F55DE7A01D6CD5BC31CA8EE403122E75A5E836B81B13",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6006482Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\FileRow.cs",
+                      "SizeBytes":  2284,
+                      "SHA256":  "01C51846D17C1BF668FE798C3C92FB9690EEC3771C378961D7DE1B0CDCB9F14C",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.5976486Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\App.xaml",
+                      "SizeBytes":  689,
+                      "SHA256":  "0E11118139097DFAA945AD6697240B7C9EEB81726986C82D27349378F346EC66",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.5537313Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\app.manifest",
+                      "SizeBytes":  1042,
+                      "SHA256":  "30ED3B6C62DF5699C81CA0E685195A0CCA3CF64F4B26FF571CC13ABA05528216",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.6332630Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\App.xaml.cs",
+                      "SizeBytes":  1549,
+                      "SHA256":  "E624794B8FBC902A17CCD88839AA50D46FCC60E47D6E8A9F11F728918AB68FF4",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.5562334Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "source-inspected",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\src\\FileRenamer.App\\Assets\\app.ico",
+                      "SizeBytes":  8401,
+                      "SHA256":  "8A85031F6669195606D479D02E10643A325E122CDD37FBF699F261880B3F4F18",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.5632365Z",
+                      "StableDuringHash":  true
+                  },
+                  {
+                      "Role":  "build-configuration",
+                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\packaging\\Build-Msix.ps1",
+                      "SizeBytes":  4010,
+                      "SHA256":  "FA1275724E88663BE198BF9D87BAC213748C092A87FC22E9B986ECD480CCC978",
+                      "LastWriteTimeUtc":  "2026-11-24T15:17:30.1696920Z",
+                      "StableDuringHash":  true
+                  }
+              ],
+    "FinalReview20261203":  {
+                                "ReviewedAt":  "2026-12-03T01:52:54.6602295+09:00",
+                                "Scope":  "Existing evidence read and documents updated; no app launch, UI automation, elevation, WACK rerun or commit.",
+                                "UserFeedback":  {
+                                                     "PerformedOn":  "2026-12-03",
+                                                     "Scope":  "100/150/200 percent scaling and movement between two monitors",
+                                                     "ReportedSummary":  "이상없음",
+                                                     "PerItemRecordsAvailable":  false,
+                                                     "ScreenshotsAvailable":  false,
+                                                     "Source":  "User-provided qa-brief-final.md"
+                                                 },
+                                "WackComparison":  {
+                                                       "HistoricalReport":  {
+                                                                                "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\docs\\pm-review\\2026-11-24\\evidence\\wack-report.xml",
+                                                                                "SizeBytes":  6899869,
+                                                                                "SHA256":  "024E425FC70F7222A0C2BB9E0E050463E36024A478274DA67291BA2CF64B62BD"
+                                                                            },
+                                                       "NewReport":  {
+                                                                         "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\wpf\\artifacts\\msix\\Wack\\20261203-010453-0b0bfb95\\report.xml",
+                                                                         "SizeBytes":  6899868,
+                                                                         "SHA256":  "98DF7517B97780315ADCD77B6D3C72A6082A0BB03B8FB94BB647FEA83FC44EE7"
+                                                                     },
+                                                       "TestIndex":  88,
+                                                       "TestName":  "차단된 실행 파일",
+                                                       "OldDetectionCount":  44,
+                                                       "NewDetectionCount":  44,
+                                                       "OrderedCaseSensitiveMessageMatch":  true,
+                                                       "AddedRemovedOrChangedCount":  0,
+                                                       "ApiReferences":  17,
+                                                       "BlockedExecutableStrings":  27,
+                                                       "DistinctReportedFilenames":  26,
+                                                       "NewGeneratedAt":  "2026-12-03 오전 1:07:18",
+                                                       "NewVersion":  "10.0.26100.9457",
+                                                       "NewOverallResult":  "WARNING",
+                                                       "NewTestResult":  "FAIL",
+                                                       "NewPartialRun":  "FALSE"
+                                                   },
+                                "SourceSearch":  {
+                                                     "Pattern":  "Process|ShellExecute|System\\.Diagnostics|Windows\\.Forms|WinForms|VisualBasic",
+                                                     "Flags":  "-n --hidden --no-ignore -i",
+                                                     "FileCount":  31,
+                                                     "ExitCode":  1,
+                                                     "Matches":  [
+
+                                                                 ],
+                                                     "Limit":  "Direct textual references only; installed build source identity not proven."
+                                                 },
+                                "ProcessObservation":  {
+                                                           "Evidence":  {
+                                                                            "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\process-watch-20261203-013406-7241802.json",
+                                                                            "SizeBytes":  8729,
+                                                                            "SHA256":  "53CA931DAB5DD7DE5492175A93E9BC959902B3EFA96CA10BE8F12470A2A5E2E1"
+                                                                        },
+                                                           "StartedAt":  "2026-12-03T01:34:06.7241802+09:00",
+                                                           "LastSavedAt":  "2026-12-03T01:48:26.9507622+09:00",
+                                                           "SavedStatus":  "Running",
+                                                           "EndedAt":  null,
+                                                           "StopReason":  null,
+                                                           "ReportedStop":  "Controller terminated monitoring early, according to qa-brief-final.md; original JSON preserved.",
+                                                           "PollIntervalMilliseconds":  500,
+                                                           "PollAttempts":  1687,
+                                                           "SuccessfulPolls":  1687,
+                                                           "AppInstanceCount":  3,
+                                                           "DirectChildrenObserved":  0,
+                                                           "UnverifiedAppExcludedCount":  1,
+                                                           "Instances":  [
+                                                                             {
+                                                                                 "ProcessId":  33824,
+                                                                                 "FirstObservedAt":  "2026-12-03T01:45:36.2836727+09:00",
+                                                                                 "LastSeenAt":  "2026-12-03T01:46:51.5415910+09:00",
+                                                                                 "ObservedSpanSeconds":  75.258
+                                                                             },
+                                                                             {
+                                                                                 "ProcessId":  25736,
+                                                                                 "FirstObservedAt":  "2026-12-03T01:46:55.1071056+09:00",
+                                                                                 "LastSeenAt":  "2026-12-03T01:47:21.7302075+09:00",
+                                                                                 "ObservedSpanSeconds":  26.623
+                                                                             },
+                                                                             {
+                                                                                 "ProcessId":  18664,
+                                                                                 "FirstObservedAt":  "2026-12-03T01:47:43.6928126+09:00",
+                                                                                 "LastSeenAt":  "2026-12-03T01:47:59.9310458+09:00",
+                                                                                 "ObservedSpanSeconds":  16.238
+                                                                             }
+                                                                         ],
+                                                           "Limitations":  [
+                                                                               "Processes that live for less than 0.5 seconds can be missed between polls, including app instances.",
+                                                                               "CIM query and JSON write time can extend the effective interval beyond 0.5 seconds.",
+                                                                               "No observed children does not prove absence of process creation.",
+                                                                               "CommandLine, ExecutablePath or CreationDate may be unavailable without additional permissions; no elevation is attempted.",
+                                                                               "App exits are inferred between LastSeenAt and ExitObservedAt, not exact OS exit timestamps.",
+                                                                               "Only direct children with ParentProcessId matching a verified app instance are recorded; grandchildren and broker-created processes are outside scope.",
+                                                                               "An app must match a current-user package installation path. Unverifiable same-name processes are excluded and noted.",
+                                                                               "PID plus CreationDate identifies instances; children are correlated by parent PID and observed app lifetime. Ambiguous PID reuse is not proof of parentage.",
+                                                                               "Package paths are resolved when monitoring starts; restart the watcher after installing an updated package.",
+                                                                               "Ctrl+C attempts a final save; forced termination preserves only the last completed snapshot."
+                                                                           ],
+                                                           "AdditionalLimit":  "Three short app observations; no per-action timeline; planned 120 minutes is not elapsed duration."
+                                                       },
+                                "ManualFiles":  {
+                                                    "InitialHashRecord":  {
+                                                                              "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\manual-files-initial.sha256",
+                                                                              "SizeBytes":  552,
+                                                                              "SHA256":  "54BB020180536A67D689EF30945503A8CF7803E14327AF4863669F92E8F80408"
+                                                                          },
+                                                    "Checks":  [
+                                                                   {
+                                                                       "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\manual-files\\A.txt",
+                                                                       "ExpectedSHA256":  "fb3f47a338611e98cb1dc1637b4f8e86d7650a863a3f51f746352a1bbb1cf4aa",
+                                                                       "ActualSHA256":  "FB3F47A338611E98CB1DC1637B4F8E86D7650A863A3F51F746352A1BBB1CF4AA",
+                                                                       "Match":  true
+                                                                   },
+                                                                   {
+                                                                       "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\manual-files\\B.txt",
+                                                                       "ExpectedSHA256":  "412d239556918fe0c3e173f28c406be3683052279e5624cfcd9067abde2cd87a",
+                                                                       "ActualSHA256":  "412D239556918FE0C3E173F28C406BE3683052279E5624CFCD9067ABDE2CD87A",
+                                                                       "Match":  true
+                                                                   },
+                                                                   {
+                                                                       "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\manual-files\\아주_긴_한글_파일명_테스트용_Very_Long_English_File_Name_For_Scaling_Check_2026.txt",
+                                                                       "ExpectedSHA256":  "67ad417730d632a2206a41f3ece46f0b6b0b6fe62ad68a6b3a780b791569de32",
+                                                                       "ActualSHA256":  "67AD417730D632A2206A41F3ECE46F0B6B0B6FE62AD68A6B3A780B791569DE32",
+                                                                       "Match":  true
+                                                                   }
+                                                               ],
+                                                    "AllMatch":  true
+                                                },
+                                "SupportingEvidence":  {
+                                                           "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\FR-02-file-evidence.json",
+                                                           "SizeBytes":  94873,
+                                                           "SHA256":  "DC92B633EFB0ED391D7A53C71537E409D042EEDF2023445A33695411E733C46A"
+                                                       },
+                                "Documents":  [
+                                                  {
+                                                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\배율-점검표.md",
+                                                      "SizeBytes":  31533,
+                                                      "SHA256":  "97A3E967A7162554491E4B83FB62C3E52B0E01188D92FC4F5D20F63D581E6B3C"
+                                                  },
+                                                  {
+                                                      "Path":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\FR-02-분류표.md",
+                                                      "SizeBytes":  25977,
+                                                      "SHA256":  "B5C99FB3662D27BAD2521C7B409D357E58CAC4C45B29F30FEC853C6C9D3B80A5"
+                                                  }
+                                              ]
+                            }
+}

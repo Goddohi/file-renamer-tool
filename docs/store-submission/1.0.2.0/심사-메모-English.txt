@@ -1,0 +1,11 @@
+File Renamer_Dohi is a WPF desktop utility for batch-renaming user-selected local files. No sign-in is required.
+
+Test steps: launch the app, add disposable sample files, select Find and Replace, enter text present in the filenames and a replacement, review the preview, and apply. Verify the filenames in File Explorer. Undo restores the last rename operation within the current app session. Template, case conversion and sequence modes are also available. File extensions are preserved.
+
+The runFullTrust capability is used to run the desktop process for local file renaming, collision checks and undo. The application manifest specifies asInvoker. The app does not require administrator elevation for normal use.
+
+The app declares Per-Monitor V2 DPI awareness in its embedded application manifest (PerMonitorV2, true/pm). In local WACK runs, DPIAwarenessValidation reported a warning because the analyzer could not process the binary at its installed location: CreateActCtx on files under WindowsApps returns access denied on our test machine, which also happens for Microsoft's own Store apps (e.g. Windows Terminal, Notepad). The same binary, and a minimal WPF control app with the same manifest, are reported as Per-Monitor V2 aware when analyzed outside the WindowsApps folder, and the installed app's window runs as Per-Monitor V2 at runtime. The app was manually checked at 100%, 150% and 200% scaling and when moved between monitors with different scaling. The Blocked executables findings come from the bundled .NET / WPF runtime files; the app's own code does not start processes.
+
+We are not claiming a clean WACK pass.
+
+Support: kmam147@gmail.com
