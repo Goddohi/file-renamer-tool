@@ -42,10 +42,10 @@ public class ModeTests
     [Fact]
     public void Template_Example()
     {
-        var s = new AppSettings { CompanyName = "오르카", UserName = "최경태" };
+        var s = new AppSettings { CompanyName = "오르카", UserName = "홍길동" };
         var m = new TemplateMode("{날짜}_{회사명}_{파일명}_{이름}", s, new DateTime(2026, 10, 22));
         var (stem, ext) = FileNameSplitter.Split("견적서.xlsx");
-        Assert.Equal("20261022_오르카_견적서_최경태.xlsx", One(m, stem) + ext);
+        Assert.Equal("20261022_오르카_견적서_홍길동.xlsx", One(m, stem) + ext);
     }
 
     [Fact]

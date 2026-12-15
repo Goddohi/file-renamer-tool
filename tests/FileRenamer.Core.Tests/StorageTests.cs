@@ -34,7 +34,7 @@ public class StorageTests : IDisposable
         var store = new SettingsStore(Path.Combine(_dir, "sub", "settings.json"));
         var s = new AppSettings
         {
-            DateFormat = "yyMMdd", CompanyName = "오르카", UserName = "최경태", Theme = AppTheme.Dark, SelectedMode = 3,
+            DateFormat = "yyMMdd", CompanyName = "오르카", UserName = "홍길동", Theme = AppTheme.Dark, SelectedMode = 3,
             Template = "{날짜}_{파일명}", UseRegex = true, CaseStyle = CaseStyle.TitleCase,
             SequenceBaseName = "보고서", SequenceStart = 5, SequenceDigits = 3, SequenceSeparator = SequenceSeparator.Hyphen,
         };

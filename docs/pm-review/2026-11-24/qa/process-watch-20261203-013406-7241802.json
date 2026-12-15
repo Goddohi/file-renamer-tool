@@ -19,7 +19,7 @@
     "ExpectedExecutablePaths":  [
                                     "C:\\Program Files\\WindowsApps\\Dohi.FileRenamerDohi_1.0.2.0_x64__0xzf0d7sark16\\FileRenamer.App.exe"
                                 ],
-    "OutputPath":  "C:\\Users\\최경태\\orca\\workspaces\\file-renamer-tool\\QA\\artifacts\\qa\\process-watch-20261203-013406-7241802.json",
+    "OutputPath":  "<QA_WORKSPACE>\\artifacts\\qa\\process-watch-20261203-013406-7241802.json",
     "Scope":  "Current-user installed package; direct children only; no app launch or elevation.",
     "Limitations":  [
                         "Processes that live for less than 0.5 seconds can be missed between polls, including app instances.",

@@ -39,12 +39,12 @@
                             ],
     "OriginalPackages":  [
                              {
-                                 "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\artifacts\\msix\\Release\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                                 "Path":  "<PROJECT_ROOT>\\artifacts\\msix\\Release\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
                                  "Sha256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
                                  "MatchesExpected":  true
                              },
                              {
-                                 "Path":  "C:\\Users\\최경태\\orca\\file-renamer-tool\\output\\store-submission\\1.0.2.0\\제출용\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
+                                 "Path":  "<PROJECT_ROOT>\\output\\store-submission\\1.0.2.0\\제출용\\Dohi.FileRenamerDohi_1.0.2.0_x64.msix",
                                  "Sha256":  "36C341C5887ED710C52D440CD47002684D12AADFF4699929493EF5E9EC0B83C9",
                                  "MatchesExpected":  true
                              }

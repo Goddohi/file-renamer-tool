@@ -346,9 +346,9 @@ public sealed class QaTests : IDisposable
     [Fact]
     public void Template_SpecExample_And_CustomDateFormat()
     {
-        var s = new AppSettings { DateFormat = "yyyy-MM-dd", CompanyName = "오르카", UserName = "최경태" };
+        var s = new AppSettings { DateFormat = "yyyy-MM-dd", CompanyName = "오르카", UserName = "홍길동" };
         var r = new TemplateMode("{날짜}_{회사명}_{파일명}_{이름}", s, new DateTime(2026, 10, 22)).Apply(["견적서"]);
-        Assert.Equal(["2026-10-22_오르카_견적서_최경태"], r);
+        Assert.Equal(["2026-10-22_오르카_견적서_홍길동"], r);
         var s2 = s with { DateFormat = "yyMMdd" };
         Assert.Equal(["261022"], new TemplateMode("{날짜}", s2, new DateTime(2026, 10, 22)).Apply(["x"]));
     }
@@ -454,7 +454,7 @@ public sealed class QaTests : IDisposable
     {
         var path = Path.Combine(_root, "cfg", "settings.json");
         var st = new SettingsStore(path);
-        var s = new AppSettings { CompanyName = "오르카", UserName = "최경태", Template = "{날짜}-{파일명}", SelectedMode = 3, SequenceDigits = 4 };
+        var s = new AppSettings { CompanyName = "오르카", UserName = "홍길동", Template = "{날짜}-{파일명}", SelectedMode = 3, SequenceDigits = 4 };
         st.Save(s);
         Assert.Equal(s, st.Load());
         Assert.Contains("오르카", File.ReadAllText(path));
